@@ -74,24 +74,27 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="765" height="459" alt="image" src="https://github.com/user-attachments/assets/10407858-c0cd-414d-88ec-57b0a515f169" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="734" height="259" alt="image" src="https://github.com/user-attachments/assets/34f4e709-921c-4f90-a09f-16a1d7b32955" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="772" height="493" alt="image" src="https://github.com/user-attachments/assets/68cf700b-45b8-4f59-bcab-f301c7e4393d" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="780" height="285" alt="image" src="https://github.com/user-attachments/assets/2078e9cf-8287-4870-acd3-292146b7fae8" />
+
+> Nota: Nesse caso, como o modelo que eu estava usando no Antigravity (Sonnet 5.5 - Médio) não tinha capacidade de ler arquivos .HTML. Eu mudei pro modelo do Gemini.
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito legal poder colaborar com mais este conteúdo para a DIO.
